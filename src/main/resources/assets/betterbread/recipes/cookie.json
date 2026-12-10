@@ -1,0 +1,27 @@
+{
+    "type": "minecraft:crafting_shaped",
+
+    "pattern":
+    [
+        "dcd"
+    ],
+
+    "key":
+    {
+        "d":
+        {
+            "item": "betterbread:dough"
+        },
+        "c":
+        {
+            "item": "minecraft:dye",
+            "data": 3
+        }
+    },
+
+    "result":
+    {
+        "item": "minecraft:cookie",
+        "count": 8
+    }
+}

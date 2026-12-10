@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:crafting_shapeless",
+
+    "ingredients": [
+        {
+            "item": "betterbread:flour"
+        },
+        {
+            "item": "minecraft:water_bucket"
+        }
+    ],
+
+    "result":
+    {
+        "item": "betterbread:dough",
+        "count": 1
+    }
+}
